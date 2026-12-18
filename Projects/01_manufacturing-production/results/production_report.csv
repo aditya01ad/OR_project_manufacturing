@@ -1,0 +1,4 @@
+product,contribution,max_demand,optimal_production,total_contribution,remaining_demand,demand_coverage_pct,demand_shadow_price_inr_per_tonne
+A,4000,60,35.0,140000.0,25.0,58.333333333333336,-0.0
+B,3000,40,15.0,45000.0,25.0,37.5,-0.0
+C,2400,15,15.0,36000.0,0.0,100.0,66.66666666666652
